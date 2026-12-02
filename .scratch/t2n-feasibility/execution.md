@@ -56,4 +56,4 @@
 - 明显私钥、GitHub token、OpenAI 风格密钥模式检查未发现匹配；报告不含实际运行会话转录或凭据。
 - 已 fetch origin，提交前 main 相对 origin/main 为 ahead 1、behind 0，可正常快进推送，无需重写历史。
 - 提交范围为本努力目录和根术语表；用户已有／并发产生的技能、锁文件及 workflows 改动保留，不纳入本次提交。
-- 交接文档按 handoff 技能保存到 OS 临时目录，不保存到仓库、不提交或推送。
+- 交接文档最初按 handoff 技能保存到 OS 临时目录；2026-12-02 用户进一步要求迁入项目 tmp/，同步修改 handoff 默认位置并以根 .gitignore 的 /tmp/ 规则保持未跟踪，不提交或推送交接内容。
