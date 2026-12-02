@@ -4,6 +4,7 @@
 - 创建子 Agent 或重大技术决策：[模型路由](reference/model-routing.md)
 - 并行修改文件或创建 Worktree：[工作空间](reference/workspace.md)
 - 测试、审查或 Goal 验收：[质量验证](reference/verification.md)
+- 未特别指定保存位置时，临时文件统一放在项目根目录 `tmp/`，按需创建。
 
 ## Agent skills
 
